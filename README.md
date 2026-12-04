@@ -12,7 +12,7 @@ timing, AI, colours and rules are the SNES game's, with the original SNES assets
 - **Hardware targets:** SD2SNES / FXPak Pro and MiSTer; developed and tested in Mesen 2.
 - **Distributed as a BPS patch only.** No ROMs are included; you need your own clean US ROM.
 
-Also by RichPimp: [*Street Fighter II Turbo* Arcade Restoration](https://github.com/R1chP1mp/sf2t-snes-release).
+Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1chP1mp/sf2-snes-release) · [*Street Fighter II Turbo* Arcade Restoration](https://github.com/R1chP1mp/sf2t-snes-release).
 
 ---
 
