@@ -1,0 +1,62 @@
+SUPER STREET FIGHTER II - ARCADE RESTORATION
+Release notes: every change in every release, newest first
+==========================================================================
+
+Both editions (standard and MSU-1) get every change unless a line says
+otherwise. Downloads: https://github.com/R1chP1mp/ssf2-snes-release
+
+
+v1.1 (build 049)
+--------------------------------------------------------------------------
+  Bug fixes
+  * A fighter picked with START, and a second player who joins with
+    START, showed the defeated portrait's blood colours on the player
+    select, VS and winner screens (Ken's red eyes, for example). Those
+    portraits have their normal colours again. The uncensored defeated
+    portraits on the win and continue screens are unchanged.
+
+  The MSU-1 music tracks are the same as in v1.0.
+
+
+v1.0 (build 048) - first public release
+--------------------------------------------------------------------------
+  Game modes
+  * EXPERT BATTLE on the title menu: all 16 opponents in the Genesis
+    Expert order, no bonus stages, with the Genesis Expert ending.
+    Super Battle is unchanged.
+
+  Presentation
+  * Uncensored defeated portraits on the win and continue screens
+    (Genesis art in SNES colours), in every fighter colour.
+  * The arcade staff credits scroll in both ending rolls, smoothly.
+  * "SUPER STREET FIGHTER II" with its space; all menu lines centred.
+
+  Animation
+  * The arcade's walk-back animations for Ryu, Ken, Blanka, Guile,
+    Chun-Li, Zangief, Dhalsim, Cammy, T. Hawk, Fei Long and Dee Jay;
+    Balrog walks back as in the arcade.
+
+  Sound
+  * Round-start announcer: "Round One... Fight!", "Final Round...".
+  * Full arcade KO cries for all 16 fighters, also at the end of the
+    continue countdown.
+  * Dhalsim's stage elephants trumpet after a KO, as in the arcade.
+
+  Music
+  * Low-health music: once a round has been won and a fighter drops to
+    a third of their health, the stage theme switches to the arcade's
+    "pinch" song (all 16 stages).
+  * OPTION MODE > MUSIC: ARCADE (default) or NORMAL (the original SNES
+    speed-up). Standard edition only.
+  * Seamless round breaks (ARCADE): the stage theme plays on between
+    rounds, as in the arcade.
+  * MSU-1 edition: the arcade's QSound soundtrack through MSU-1 (63
+    tracks). Sound effects and voices still come from the SNES sound
+    chip.
+
+  Bug fixes (vs. the original SNES release)
+  * KO cries were cut short and repeated; the whole cry now plays.
+  * A CPU fighter on the left side used the wrong walk animation.
+  * Walking back played the forward walk in reverse.
+  * Low-health music only sped up the theme.
+  * The music stopped between rounds.
