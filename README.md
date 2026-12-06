@@ -102,6 +102,7 @@ Bugs and gaps in the original SNES release that this patch addresses:
 
 Fixes to the patch itself during testing:
 - Fighters picked with Start (and a second player joining with Start) no longer show the defeated portrait's blood colours on the select, VS and winner screens (v1.1).
+- M. Bison's defeated portrait: the tops of his ears are his cap's colour, not blood (v1.2).
 - A defeated M. Bison's aura no longer turns the winner's portrait blue.
 - Menu lines stay centred after pressing Start.
 - No slowdown and no stage sounds during the seamless round break.
