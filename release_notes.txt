@@ -6,6 +6,15 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2-snes-release
 
 
+v1.2 (build 050)
+--------------------------------------------------------------------------
+  Bug fixes
+  * M. Bison's defeated portrait: the tops of his ears are his cap's
+    colour again, as in the uncensored art (they showed blood).
+
+  The MSU-1 music tracks are the same as in v1.1.
+
+
 v1.1 (build 049)
 --------------------------------------------------------------------------
   Bug fixes
