@@ -54,7 +54,7 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 | Feature | Description |
 |---|---|
 | **Defeated portraits** | The beaten faces on the win and continue screens are uncensored, using the Genesis version's art on the SNES grid and recoloured to the SNES palettes, with a maroon blood colour and hand edits. They work in every colour a fighter can be picked in. M. Bison's aura is kept. |
-| **Staff credits** | The SSF2 arcade staff credits now scroll in both SNES ending rolls: in place of the cast list in the CAST roll, and over the credits fights. Both rolls scroll smoothly. |
+| **Staff credits** | The SSF2 arcade staff credits now run in both SNES ending rolls. In the CAST roll they scroll smoothly, in place of the cast list. Over the credits fights they are typed out one card at a time, as in the SNES SF2 Turbo; the last fight has no text. |
 | **Title text** | "SUPER STREET FIGHTER II" with its space before the II, and all menu lines centred, including EXPERT, VERSUS and TOURNAMENT BATTLE. |
 | **Credits** | An *Arcade Restoration* line on the opening screen and a last section in both staff rolls. |
 
@@ -68,6 +68,8 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 - **Round-start announcer:** "Round… One / Two / Three… Fight!" and "Final Round… Fight!", using the arcade's QSound clips.
 - **Arcade KO cries** for all 16 fighters. The SNES cut each cry short and repeated it; now the whole arcade cry plays. This includes the cry at the end of the continue countdown.
 - **Dhalsim's stage:** the elephants trumpet after a KO as they do in the arcade.
+- **Round ends at the arcade's pace:** the announcer, the crowd and the winner's voice load while the game runs on, so the win pose and "You Win" come on the arcade's frame. The black screens before a round are shorter too.
+- **Sounds on the arcade's timing:** whooshes, voices and hits of 10 fighters corrected against the arcade, among them Dhalsim's Yoga Flame and Teleport, Guile's sweep and Balrog's Turn Punch.
 
 ### 🎵 Music
 
@@ -92,7 +94,10 @@ Bugs and gaps in the original SNES release that this patch addresses:
 
 | Original SNES behaviour | Now |
 |---|---|
-| KO cries cut short and repeated | The arcade's whole cry plays |
+| KO cries cut short and repeated | The arcade's whole cry plays, and the win pose waits for it |
+| The game stopped to load sounds after a KO | They load in the background |
+| The thrower's grunt started six times in a row | Once, as in the arcade |
+| Lost frames in fights at 3 stars | Next to none |
 | A CPU fighter on the left side used the wrong walk animation | Fixed |
 | Walking back played the forward walk in reverse | The arcade's walk-back images |
 | Defeated portraits censored | Uncensored, in every colour |
@@ -103,6 +108,9 @@ Bugs and gaps in the original SNES release that this patch addresses:
 Fixes to the patch itself during testing:
 - Fighters picked with Start (and a second player joining with Start) no longer show the defeated portrait's blood colours on the select, VS and winner screens (v1.1).
 - M. Bison's defeated portrait: the tops of his ears are his cap's colour, not blood (v1.2).
+- A fireball's hit draws all three of its stars in the right place (v1.3).
+- The music plays in the round after a double KO (v1.3).
+- MSU-1: the staff roll's music loops instead of stopping after 98 seconds (v1.3).
 - A defeated M. Bison's aura no longer turns the winner's portrait blue.
 - Menu lines stay centred after pressing Start.
 - No slowdown and no stage sounds during the seamless round break.
