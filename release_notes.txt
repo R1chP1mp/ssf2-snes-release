@@ -6,6 +6,48 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2-snes-release
 
 
+v1.3 (build 056)
+--------------------------------------------------------------------------
+  Sound
+  * Round ends at the arcade's pace: the game no longer stops to load
+    sounds after a KO or a time over, so the win pose and "You Win" come
+    as soon as in the arcade. The black screens before a round are
+    shorter too.
+  * KO cries are never cut off: the win pose waits for the loser's cry.
+    Dee Jay's cry has its missing first part back. Ryu's and Dhalsim's
+    end one faint echo sooner.
+  * Whooshes, voices and hits of 10 fighters on the arcade's timing:
+    E. Honda, Blanka, Guile, Zangief, Dhalsim, Balrog, Vega, M. Bison,
+    Fei Long and Dee Jay. Among them: Dhalsim's Yoga Flame and Teleport,
+    Guile's sweep and Balrog's Turn Punch.
+  * No thud as a knocked-down or thrown fighter lands from the bounce,
+    as in the arcade.
+
+  Speed
+  * Fights at 3 stars run at full speed with next to no lost frames,
+    fewer than the original SNES game.
+
+  Presentation
+  * Staff credits over the credits fights: typed out one card at a time,
+    as in the SNES Street Fighter II Turbo, instead of scrolling. The
+    last fight has no text.
+
+  Bug fixes
+  * A fireball's hit drew one of its three stars in the wrong place.
+  * The round after a double KO had no music (standard edition, MUSIC =
+    ARCADE).
+  * The thrower's grunt started six times in a row; now once, as in the
+    arcade.
+  * The end of some win laughs was cut off (Sagat, E. Honda, Chun-Li,
+    Blanka).
+  * Loading the match after a bonus stage overwrote a few bytes of
+    working memory.
+  * MSU-1 edition: the staff roll's music stopped after 98 seconds; it
+    loops now.
+
+  The MSU-1 music tracks are the same as in v1.0.
+
+
 v1.2 (build 050)
 --------------------------------------------------------------------------
   Bug fixes
